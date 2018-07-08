@@ -1,3 +1,3 @@
-* ng2-charts
-    * [GitHub Repo](https://github.com/valor-software/ng2-charts)
-    * [Official Example](https://valor-software.com/ng2-charts/)
+Zur Darstellung der Unternehmenswertverteilung bei stochastischer Berechnung nutzen wir **highcharts** in Verbindung mit Angular.
+(Official Highcharts Doku)[https://www.highcharts.com/docs]
+(Example Tutorial)[https://medium.com/@balramchavan/using-highcharts-with-angular-5-6c6564a55cf0]
